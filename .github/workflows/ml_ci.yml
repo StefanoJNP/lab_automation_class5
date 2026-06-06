@@ -2,7 +2,7 @@ name: MLOps CI Pipeline
 
 on: 
   pull_request:
-    branches: [opened, synchronize, reopened]
+    types: [opened, synchronize, reopened]
 
 jobs:
   validate-and-report:
